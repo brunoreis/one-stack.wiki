@@ -4,12 +4,14 @@ https://medium.com/@osuissa/javascript-testes-validate-tdd-1534b4a7270e
 
 Qual CodeStyle você utiliza para o JavaScript? Conheça uma versão levemente mudada do Standard, focado na legibilidade de um código mais Funcional.
 
-JavaScript — CodeStyle — Standard — Functional extended
+https://medium.com/@osuissa/javascript-codestyle-standard-functional-extended-d08f60bcbf82
 
 JavaScript — Você não precisa de else
+
 https://medium.com/@osuissa/javascript-refatoracao-voce-nao-precisa-de-else-302ed8a56834
 
 Curso Refatoração para JS(Jean Suissa) Funcional
+
 https://github.com/suissa/Curso-refatoracao-para-js-funcional
 
 
