@@ -3,6 +3,10 @@ http://mern.io/ - Scaffolding - Mongo Express React Node - MERN is a scaffolding
 Data
 ===
 
+JOI & AJV - json validator and object validator:
+https://github.com/hapijs/joi
+https://github.com/epoberezkin/ajv
+
 knex - Knex.js is a "batteries included" SQL query builder for Postgres, MSSQL, MySQL, MariaDB, SQLite3, Oracle, and Amazon Redshift designed to be flexible, portable, and fun to use.
 https://knexjs.org/
 
