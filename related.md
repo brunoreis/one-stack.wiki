@@ -2,6 +2,7 @@ http://mern.io/ - Scaffolding - Mongo Express React Node - MERN is a scaffolding
 
 https://adonisjs.com/ - Writing micro-services or you are a fan of TDD, it all boils down to confidence. AdonisJs simplicity will make you feel confident about your code.
 
+ORM for TypeScript and JavaScript (ES7, ES6, ES5). Supports MySQL, PostgreSQL, MariaDB, SQLite, MS SQL Server, Oracle, WebSQL databases. Works in NodeJS, Browser, Ionic, Cordova and Electron platforms. http://typeorm.io
 
 Data
 ===
