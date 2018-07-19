@@ -4,6 +4,8 @@ Data
 ===
 
 knex - Knex.js is a "batteries included" SQL query builder for Postgres, MSSQL, MySQL, MariaDB, SQLite3, Oracle, and Amazon Redshift designed to be flexible, portable, and fun to use.
+https://knexjs.org/
 
 waterline - ORM - Waterline is a next-generation storage and retrieval engine, and the default ORM used in the Sails framework.
+https://www.npmjs.com/package/waterline
 
