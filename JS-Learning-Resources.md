@@ -1,3 +1,5 @@
+https://medium.com/javascript-scene/top-javascript-frameworks-topics-to-learn-in-2017-700a397b711
+
 Parte 1 dessa série sobre Testes onde abordarei a utilização do TDD para a criação de funções de validação para campos do Banco de Dados.
 
 https://medium.com/@osuissa/javascript-testes-validate-tdd-1534b4a7270e
