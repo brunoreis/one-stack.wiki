@@ -1,4 +1,9 @@
+https://www.quora.com/What-is-the-best-way-of-learning-Node-js#
+
+https://www.pluralsight.com/courses/code-school-real-time-web-with-nodejs
+
 The best free JavaScript resources
+
 
 https://jsbooks.revolunet.com/
 
