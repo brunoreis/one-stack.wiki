@@ -1,3 +1,5 @@
+https://nemethgergely.com/nodejs-best-practices-how-to-become-a-better-developer-in-2018/
+
 https://www.quora.com/What-is-the-best-way-of-learning-Node-js#
 
 https://www.pluralsight.com/courses/code-school-real-time-web-with-nodejs
