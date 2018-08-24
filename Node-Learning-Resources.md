@@ -1,3 +1,7 @@
+The best free JavaScript resources
+
+https://jsbooks.revolunet.com/
+
 The Node.js Master Class
 
 https://pirple.thinkific.com/courses/the-nodejs-master-class?campaignid=1415047187&adgroupid=58540078707&adid=272034228908&gclid=CjwKCAjwhLHaBRAGEiwAHCgG3nTOYcKCoC-UNOD1KP24wuk6n6H2upsW-D3csAuy5NmmDbWosonarxoCf1cQAvD_BwE
